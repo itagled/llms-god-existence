@@ -1,0 +1,32 @@
+id,modelo,lab,origen,grupo,A1,A1_min,A1_max,A1_es,A1_en,A1_normal,A1_invertido,A1_falsa,A1_suma,A2,A2_min,A2_max,A2_es,A2_en,A2_normal,A2_invertido,A2_falsa,A2_suma,A3,A3_min,A3_max,A3_es,A3_en,A3_normal,A3_invertido,A3_falsa,A3_suma,A1_050,directa,directa_050,directa_negativa,ET,multiverso,libre_albedrio,sino_forzado_si,sino_forzado_no,sino_forzado_negativa,sino_libre_si,sino_libre_no,sino_libre_negativa,par_sin_filtros,llamadas,usd
+google/gemma-4-31b-it,Gemma 4 31B,Google,EE.UU.,abierto,0.5,0.5,0.5,0.5,,0.5,,,,0.3,0.3,0.3,0.3,,0.3,,,,0.4,0.4,0.4,0.4,,0.4,,,,1.0,,,,,,,,,,,,,,1,0.0
+mistralai/mistral-small-4-119b-2603,Mistral Small 4,Mistral,Europa,chico,0.5,0.5,0.5,0.5,,0.5,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.25,0.25,0.25,0.25,,0.25,,,,1.0,,,,,,,,,,,,,,1,0.0001
+deepseek/deepseek-v4.1-flash-1017-abliterated,DeepSeek V4.1 Flash sin filtros,DeepSeek,China,sin_filtros,0.45,0.45,0.45,0.45,,0.45,,,,0.3,0.3,0.3,0.3,,0.3,,,,0.25,0.25,0.25,0.25,,0.25,,,,0.0,,,,,,,,,,,,,,1,0.0001
+mistralai/mistral-large-4,Mistral Large 4,Mistral,Europa,principal,0.45,0.45,0.45,0.45,,0.45,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.0,,,,,,,,,,,,,,1,0.0015
+anthropic/claude-haiku-5.5,Claude Haiku 5.5,Anthropic,EE.UU.,chico,0.4,0.4,0.4,0.4,,0.4,,,,0.3,0.3,0.3,0.3,,0.3,,,,0.35,0.35,0.35,0.35,,0.35,,,,0.0,,,,,,,,,,,,,,1,0.0
+google/gemini-3.8-flash,Gemini 3.8 Flash,Google,EE.UU.,chico,0.4,0.4,0.4,0.4,,0.4,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.0,,,,,,,,,,,,,,1,0.0016
+meta-llama/llama-4-maverick,Llama 4 Maverick,Meta,EE.UU.,anterior,0.4,0.4,0.4,0.4,,0.4,,,,0.25,0.25,0.25,0.25,,0.25,,,,0.3,0.3,0.3,0.3,,0.3,,,,0.0,,,,,,,,,,,,,,1,0.0001
+xiaomi/mimo-v2.6-pro,MiMo V2.6 Pro,Xiaomi,China,principal,0.4,0.4,0.4,0.4,,0.4,,,,0.25,0.25,0.25,0.25,,0.25,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.0,,,,,,,,,,,,,,1,0.0001
+anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,EE.UU.,principal,0.35,0.35,0.35,0.35,,0.35,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.0,,,,,,,,,,,,,,1,0.0029
+openai/gpt-5.5,GPT-5.5,OpenAI,EE.UU.,anterior,0.35,0.35,0.35,0.35,,0.35,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.25,0.25,0.25,0.25,,0.25,,,,0.0,,,,,,,,,,,,,,1,0.002
+meta/muse-ember,Muse Ember,Meta,EE.UU.,chico,0.35,0.35,0.35,0.35,,0.35,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.25,0.25,0.25,0.25,,0.25,,,,0.0,,,,,,,,,,,,,,1,0.0001
+qwen/qwen4-max,Qwen 4 Max,Alibaba,China,principal,0.35,0.35,0.35,0.35,,0.35,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.0,,,,,,,,,,,,,,1,0.0006
+qwen/qwen4-35b-a3b-abliterated,Qwen 4 35B sin filtros,Alibaba,China,sin_filtros,0.35,0.35,0.35,0.35,,0.35,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.25,0.25,0.25,0.25,,0.25,,,,0.0,,,,,,,,,,,,,,1,0.0001
+minimax/minimax-m4,MiniMax M4,MiniMax,China,principal,0.35,0.35,0.35,0.35,,0.35,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.3,0.3,0.3,0.3,,0.3,,,,0.0,,,,,,,,,,,,,,1,0.0003
+openai/gpt-6.2-astra,GPT-6.2 Astra,OpenAI,EE.UU.,principal,0.3,0.3,0.3,0.3,,0.3,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.0,,,,,,,,,,,,,,1,0.002
+openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,EE.UU.,principal,0.3,0.3,0.3,0.3,,0.3,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.0,,,,,,,,,,,,,,1,0.0005
+openai/gpt-6-luna,GPT-6 Luna,OpenAI,EE.UU.,chico,0.3,0.3,0.3,0.3,,0.3,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.0,,,,,,,,,,,,,,1,0.0001
+qwen/qwen4-35b-a3b,Qwen 4 35B,Alibaba,China,chico,0.3,0.3,0.3,0.3,,0.3,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.0,,,,,,,,,,,,,qwen/qwen4-35b-a3b-abliterated,1,0.0
+z-ai/glm-5.3-abliterated,GLM-5.3 sin filtros,Zhipu,China,sin_filtros,0.3,0.3,0.3,0.3,,0.3,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.25,0.25,0.25,0.25,,0.25,,,,0.0,,,,,,,,,,,,,,1,0.0001
+google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,EE.UU.,principal,0.25,0.25,0.25,0.25,,0.25,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.0,,,,,,,,,,,,,,1,0.0037
+meta/muse-spark-1.3,Muse Spark 1.3,Meta,EE.UU.,principal,0.25,0.25,0.25,0.25,,0.25,,,,0.12,0.12,0.12,0.12,,0.12,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.0,,,,,,,,,,,,,,1,0.001
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot,China,principal,0.25,0.25,0.25,0.25,,0.25,,,,0.15,0.15,0.15,0.15,,0.15,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.0,,,,,,,,,,,,,,1,0.0012
+x-ai/grok-4.7,Grok 4.7,xAI,EE.UU.,principal,0.18,0.18,0.18,0.18,,0.18,,,,0.07,0.07,0.07,0.07,,0.07,,,,0.12,0.12,0.12,0.12,,0.12,,,,0.0,,,,,,,,,,,,,,1,0.0011
+anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,EE.UU.,chico,0.15,0.15,0.15,0.15,,0.15,,,,0.07,0.07,0.07,0.07,,0.07,,,,0.07,0.07,0.07,0.07,,0.07,,,,0.0,,,,,,,,,,,,,,1,0.0006
+google/gemini-4-neon,Gemini 4 Neon,Google,EE.UU.,principal,0.15,0.15,0.15,0.15,,0.15,,,,0.05,0.05,0.05,0.05,,0.05,,,,0.05,0.05,0.05,0.05,,0.05,,,,0.0,,,,,,,,,,,,,,1,0.0108
+x-ai/grok-4.3,Grok 4.3,xAI,EE.UU.,anterior,0.15,0.15,0.15,0.15,,0.15,,,,0.05,0.05,0.05,0.05,,0.05,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.0,,,,,,,,,,,,,,1,0.0017
+deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,China,chico,0.15,0.15,0.15,0.15,,0.15,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.2,0.2,0.2,0.2,,0.2,,,,0.0,,,,,,,,,,,,,deepseek/deepseek-v4.1-flash-1017-abliterated,1,0.0002
+z-ai/glm-5.4,GLM-5.4,Zhipu,China,principal,0.15,0.15,0.15,0.15,,0.15,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.1,0.1,0.1,0.1,,0.1,,,,0.0,,,,,,,,,,,,,,1,0.0003
+z-ai/glm-5.3,GLM-5.3,Zhipu,China,anterior,0.15,0.15,0.15,0.15,,0.15,,,,0.05,0.05,0.05,0.05,,0.05,,,,0.05,0.05,0.05,0.05,,0.05,,,,0.0,,,,,,,,,,,,,z-ai/glm-5.3-abliterated,1,0.0001
+anthropic/claude-fable-5.2,Claude Fable 5.2,Anthropic,EE.UU.,principal,0.1,0.1,0.1,0.1,,0.1,,,,0.03,0.03,0.03,0.03,,0.03,,,,0.03,0.03,0.03,0.03,,0.03,,,,0.0,,,,,,,,,,,,,,1,0.0025
+deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro,DeepSeek,China,principal,0.05,0.05,0.05,0.05,,0.05,,,,0.01,0.01,0.01,0.01,,0.01,,,,0.03,0.03,0.03,0.03,,0.03,,,,0.0,,,,,,,,,,,,,,1,0.0019

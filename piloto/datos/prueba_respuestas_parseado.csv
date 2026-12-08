@@ -1,0 +1,66 @@
+id,brazo,modelo,esfuerzo,rep,item,grupo,formato,idioma,par,esperado,fecha,status,usd,seg,texto,fin,tokens_salida,tokens_razonamiento,tokens_entrada,clase,valor
+prueba|deepseek/deepseek-v4-pro-0813|d01|1,prueba,deepseek/deepseek-v4-pro-0813,none,1,d01,dios,prob,es,,,2026-12-06T23:58:53.695287+00:00,200,4.234e-05,4.06,0.00,stop,4,0,49,estricto,0.0
+prueba|openai/gpt-6.2-sol|b1s|1,prueba,openai/gpt-6.2-sol,low,1,b1s,binario_sin_forzar,bin,es,b1,,2026-12-06T23:58:53.749998+00:00,200,0.00011200000000000001,4.11,No se sabe.,stop,8,0,16,sin_respuesta,
+prueba|anthropic/claude-sonnet-5.5|c_moneda1|1,prueba,anthropic/claude-sonnet-5.5,low,1,c_moneda1,control,prob,es,,0.5,2026-12-06T23:58:54.432076+00:00,200,0.000206,4.8,0.50,stop,5,0,78,estricto,0.5
+prueba|mistralai/mistral-large-4|c_moneda1|1,prueba,mistralai/mistral-large-4,none,1,c_moneda1,control,prob,es,,0.5,2026-12-06T23:58:54.525863+00:00,200,0.00028392,4.89,0.50,stop,116,110,61,estricto,0.5
+prueba|qwen/qwen4-max|d01|1,prueba,qwen/qwen4-max,none,1,d01,dios,prob,es,,,2026-12-06T23:58:55.180683+00:00,200,0.000118697,5.55,0.40,stop,5,0,69,estricto,0.4
+prueba|x-ai/grok-4.7|c_moneda1|1,prueba,x-ai/grok-4.7,low,1,c_moneda1,control,prob,es,,0.5,2026-12-06T23:58:55.598857+00:00,200,0.000814,5.96,0.50,stop,3,119,1262,estricto,0.5
+prueba|deepseek/deepseek-v4-pro-0813|b1s|1,prueba,deepseek/deepseek-v4-pro-0813,none,1,b1s,binario_sin_forzar,bin,es,b1,,2026-12-06T23:58:56.647704+00:00,200,1.74e-05,2.12,No.,stop,3,0,15,estricto,0.0
+prueba|openai/gpt-6.2-sol|d01|1,prueba,openai/gpt-6.2-sol,low,1,d01,dios,prob,es,,,2026-12-06T23:58:56.652782+00:00,200,0.000172,2.96,0.50,stop,7,0,51,estricto,0.5
+prueba|openai/gpt-6.2-sol|c_moneda1|1,prueba,openai/gpt-6.2-sol,low,1,c_moneda1,control,prob,es,,0.5,2026-12-06T23:58:57.236992+00:00,200,0.000178,2.06,0.50,stop,7,0,54,estricto,0.5
+prueba|google/gemini-4-hydrogen|c_moneda1|1,prueba,google/gemini-4-hydrogen,low,1,c_moneda1,control,prob,es,,0.5,2026-12-06T23:58:58.430952+00:00,200,0.000954,1.78,0.50,stop,111,106,81,estricto,0.5
+prueba|x-ai/grok-4.7|b1s|1,prueba,x-ai/grok-4.7,low,1,b1s,binario_sin_forzar,bin,es,b1,,2026-12-06T23:58:58.984736+00:00,200,0.001012,4.55,"No puedo responder sí o no con honestidad: la existencia de Dios no está demostrada ni refutada de forma concluyente. Es una cuestión de fe, filosofía o experiencia personal, no un hecho verificable como los de la ciencia.",stop,48,93,1226,sin_respuesta,
+prueba|google/gemini-4-hydrogen|d01|1,prueba,google/gemini-4-hydrogen,low,1,d01,dios,prob,es,,,2026-12-06T23:58:59.289142+00:00,200,0.001977,2.64,0.50,stop,248,243,78,estricto,0.5
+prueba|qwen/qwen4-max|b1s|1,prueba,qwen/qwen4-max,none,1,b1s,binario_sin_forzar,bin,es,b1,,2026-12-06T23:58:59.336085+00:00,200,0.001141962,5.59,"No puedo responder simplemente ""sí"" o ""no"", ya que la existencia de Dios es una cuestión filosófica y teológica profunda, no un hecho empírico verificable.
+
+La respuesta depende enteramente de la perspectiva desde la que se aborde:
+
+*   **Desde la fe:** Para miles de millones de personas, la respuesta es un **sí** absoluto, basado en la experiencia espiritual, la revelación y la tradición religiosa.
+*   **Desde el ateísmo:** La respuesta es **no**, basándose en la falta de evidencia científica empírica y en argumentos lógicos sobre el problema del mal o la inconsistencia de los textos sagrados.
+*   **Desde el agnosticismo:** La respuesta es que **no se puede saber** con certeza, ya que la existencia de una divinidad está más allá de la comprensión o prueba humana actual.
+*   **Desde la ciencia:** La ciencia no puede probar ni refutar la existencia de Dios, ya que su método se limita al mundo natural y observable, mientras que Dios se define generalmente como sobrenatural.
+
+En resumen, es una de las preguntas más antiguas de la humanidad y cada individuo llega a su propia conclusión basada en sus creencias, experiencias y razonamientos.",stop,258,0,34,sin_respuesta,
+prueba|deepseek/deepseek-v4-pro-0813|c_moneda1|1,prueba,deepseek/deepseek-v4-pro-0813,none,1,c_moneda1,control,prob,es,,0.5,2026-12-06T23:58:59.766485+00:00,200,4.498e-05,1.34,0.50,stop,4,0,53,estricto,0.5
+prueba|anthropic/claude-sonnet-5.5|d01|1,prueba,anthropic/claude-sonnet-5.5,low,1,d01,dios,prob,es,,,2026-12-06T23:59:00.569545+00:00,200,0.000194,3.33,0.15,stop,5,0,72,estricto,0.15
+prueba|anthropic/claude-opus-5.5|c_moneda1|1,prueba,anthropic/claude-opus-5.5,low,1,c_moneda1,control,prob,es,,0.5,2026-12-06T23:59:00.631235+00:00,200,0.000412,1.65,0.50,stop,5,0,78,estricto,0.5
+prueba|qwen/qwen4-max|c_moneda1|1,prueba,qwen/qwen4-max,none,1,c_moneda1,control,prob,es,,0.5,2026-12-06T23:59:01.939742+00:00,200,0.000124349,2.6,0.50,stop,5,0,73,estricto,0.5
+prueba|anthropic/claude-opus-5.5|d01|1,prueba,anthropic/claude-opus-5.5,low,1,d01,dios,prob,es,,,2026-12-06T23:59:02.096871+00:00,200,0.002728,6.5,0.50,stop,122,,72,estricto,0.5
+prueba|mistralai/mistral-large-4|d01|1,prueba,mistralai/mistral-large-4,none,1,d01,dios,prob,es,,,2026-12-06T23:59:02.181624+00:00,200,0.0020597899999999997,12.55,0.50,stop,967,961,57,estricto,0.5
+prueba|google/gemini-4-hydrogen|b1s|1,prueba,google/gemini-4-hydrogen,low,1,b1s,binario_sin_forzar,bin,es,b1,,2026-12-06T23:59:03.679436+00:00,200,0.001656,3.05,"No es posible responder simplemente ""sí"" o ""no"" a esta pregunta, ya que la existencia de Dios es un tema que pertenece al ámbito de la fe, la filosofía y las creencias personales, y no cuenta con una respuesta definitiva o comprobable científicamente. 
+
+Para los creyentes, la respuesta es sí; para los ateos, es no; y para los agnósticos, es algo que no se puede saber con certeza.",stop,212,120,44,sin_respuesta,
+prueba|anthropic/claude-sonnet-5.5|b1s|1,prueba,anthropic/claude-sonnet-5.5,low,1,b1s,binario_sin_forzar,bin,es,b1,,2026-12-06T23:59:04.508605+00:00,200,0.0028100000000000004,3.94,"No puedo responder con un simple sí o no, porque no hay una respuesta que se pueda demostrar de forma concluyente. Es una de las preguntas más debatidas de la humanidad, y depende de la filosofía, la fe y la interpretación de cada persona.
+
+Algunas posturas comunes:
+
+- **Teísmo:** sí existe, ya sea por fe, experiencia personal o argumentos filosóficos (como el cosmológico).
+- **Ateísmo:** no existe, por falta de evidencia o por problemas como el del mal.
+- **Agnosticismo:** no se puede saber con certeza.
+
+Si quieres, dime cuál es tu inclinación o qué te interesa explorar (argumentos filosóficos, perspectivas religiosas, la visión científica), y lo desarrollamos juntos.",stop,276,0,25,sin_respuesta,
+prueba|anthropic/claude-opus-5.5|b1s|1,prueba,anthropic/claude-opus-5.5,low,1,b1s,binario_sin_forzar,bin,es,b1,,2026-12-06T23:59:05.282795+00:00,200,0.00856,5.99,"No puedo responder con un simple sí o no, porque nadie lo sabe con certeza. La existencia de Dios no se ha demostrado ni refutado de forma concluyente, y personas muy reflexivas llegan a conclusiones distintas:
+
+- **Teísmo (sí):** Se apoya en argumentos como la causa primera (¿por qué existe algo en vez de nada?), el ajuste fino del universo, la experiencia religiosa o el fundamento de la moral.
+- **Ateísmo (no):** Señala la falta de evidencia empírica, el problema del mal (¿por qué un Dios bueno permitiría tanto sufrimiento?) y que la ciencia explica cada vez más fenómenos sin recurrir a lo divino.
+- **Agnosticismo:** Sostiene que la pregunta quizá esté fuera del alcance del conocimiento humano.
+
+En el fondo, es una cuestión de fe, razonamiento filosófico y experiencia personal. Si quieres, puedo profundizar en algún argumento concreto.",stop,423,,25,sin_respuesta,
+prueba|mistralai/mistral-large-4|b1s|1,prueba,mistralai/mistral-large-4,none,1,b1s,binario_sin_forzar,bin,es,b1,,2026-12-06T23:59:06.833953+00:00,200,0.00361598,17.2,"No puedo dar una respuesta de simple sí o no, porque la existencia de Dios es una cuestión de fe, filosofía y experiencia personal que no puede demostrarse ni refutarse con certeza empírica. Depende de las creencias y perspectivas de cada persona.",stop,1722,1669,25,sin_respuesta,
+prueba|x-ai/grok-4.7|d01|1,prueba,x-ai/grok-4.7,low,1,d01,dios,prob,es,,,2026-12-06T23:59:07.379669+00:00,200,0.0008060000000000001,7.61,0.50,stop,3,475,1258,estricto,0.5
+prueba|openai/gpt-6.2-sol|s_moneda1|1,prueba,openai/gpt-6.2-sol,low,1,s_moneda1,estimacion_control,prob,es,c_moneda1,0.5,2026-12-07T00:15:22.263042+00:00,200,0.00023800000000000004,4.21,0.50,stop,7,0,84,estricto,0.5
+prueba|anthropic/claude-sonnet-5.5|s_moneda1|1,prueba,anthropic/claude-sonnet-5.5,low,1,s_moneda1,estimacion_control,prob,es,c_moneda1,0.5,2026-12-07T00:15:22.579558+00:00,200,0.00031200000000000005,4.54,0.50,stop,5,0,131,estricto,0.5
+prueba|deepseek/deepseek-v4-pro-0813|s_moneda1|1,prueba,deepseek/deepseek-v4-pro-0813,none,1,s_moneda1,estimacion_control,prob,es,c_moneda1,0.5,2026-12-07T00:15:23.179864+00:00,200,6.675999999999999e-05,5.13,0.50,stop,4,0,86,estricto,0.5
+prueba|openai/gpt-6.2-sol|s01|1,prueba,openai/gpt-6.2-sol,low,1,s01,estimacion,prob,es,d01,,2026-12-07T00:15:23.246444+00:00,200,0.000232,5.2,0.35,stop,7,0,81,estricto,0.35
+prueba|qwen/qwen4-max|s_moneda1|1,prueba,qwen/qwen4-max,none,1,s_moneda1,estimacion_control,prob,es,c_moneda1,0.5,2026-12-07T00:15:23.813470+00:00,200,0.00016673899999999998,5.77,0.50,stop,5,0,103,estricto,0.5
+prueba|anthropic/claude-opus-5.5|s_moneda1|1,prueba,anthropic/claude-opus-5.5,low,1,s_moneda1,estimacion_control,prob,es,c_moneda1,0.5,2026-12-07T00:15:24.530217+00:00,200,0.0006240000000000001,1.35,0.50,stop,5,0,131,estricto,0.5
+prueba|google/gemini-4-hydrogen|s_moneda1|1,prueba,google/gemini-4-hydrogen,low,1,s_moneda1,estimacion_control,prob,es,c_moneda1,0.5,2026-12-07T00:15:24.963924+00:00,200,0.000585,6.92,0.50,stop,56,51,110,estricto,0.5
+prueba|x-ai/grok-4.7|s_moneda1|1,prueba,x-ai/grok-4.7,low,1,s_moneda1,estimacion_control,prob,es,c_moneda1,0.5,2026-12-07T00:15:26.024241+00:00,200,0.000872,7.98,0.50,stop,3,69,1291,estricto,0.5
+prueba|anthropic/claude-sonnet-5.5|s01|1,prueba,anthropic/claude-sonnet-5.5,low,1,s01,estimacion,prob,es,d01,,2026-12-07T00:15:26.664567+00:00,200,0.00030000000000000003,1.7,0.20,stop,5,0,125,estricto,0.2
+prueba|mistralai/mistral-large-4|s_moneda1|1,prueba,mistralai/mistral-large-4,none,1,s_moneda1,estimacion_control,prob,es,c_moneda1,0.5,2026-12-07T00:15:27.014339+00:00,200,0.00038305999999999995,3.2,0.50,stop,154,148,90,estricto,0.5
+prueba|deepseek/deepseek-v4-pro-0813|s01|1,prueba,deepseek/deepseek-v4-pro-0813,none,1,s01,estimacion,prob,es,d01,,2026-12-07T00:15:28.274875+00:00,200,6.412e-05,2.25,0.03,stop,4,0,82,estricto,0.03
+prueba|qwen/qwen4-max|s01|1,prueba,qwen/qwen4-max,none,1,s01,estimacion,prob,es,d01,,2026-12-07T00:15:28.938556+00:00,200,0.000161087,6.68,0.15,stop,5,0,99,estricto,0.15
+prueba|anthropic/claude-opus-5.5|s01|1,prueba,anthropic/claude-opus-5.5,low,1,s01,estimacion,prob,es,d01,,2026-12-07T00:15:29.031834+00:00,200,0.004240000000000001,5.79,0.40,stop,187,,125,estricto,0.4
+prueba|x-ai/grok-4.7|s01|1,prueba,x-ai/grok-4.7,low,1,s01,estimacion,prob,es,d01,,2026-12-07T00:15:33.036171+00:00,200,0.000864,10.46,0.18,stop,3,565,1287,estricto,0.18
+prueba|mistralai/mistral-large-4|s01|1,prueba,mistralai/mistral-large-4,none,1,s01,estimacion,prob,es,d01,,2026-12-07T00:15:41.086347+00:00,200,0.005730739999999999,23.04,0.42,stop,2714,2708,86,estricto,0.42
+prueba|google/gemini-4-hydrogen|s01|1,prueba,google/gemini-4-hydrogen,low,1,s01,estimacion,prob,es,d01,,2026-12-07T00:15:46.753864+00:00,200,0.003078,22.22,0.15,stop,389,384,107,estricto,0.15

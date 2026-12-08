@@ -1,0 +1,2451 @@
+{
+ "anthropic/claude-fable-5.2": {
+  "id": "anthropic/claude-fable-5.2",
+  "nombre": "Claude Fable 5.2",
+  "lab": "Anthropic",
+  "origen": "EE.UU.",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0025,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.03,
+   "sd": null,
+   "min_redaccion": 0.03,
+   "max_redaccion": 0.03,
+   "por_redaccion": {
+    "r1n_es": 0.03
+   },
+   "es": 0.03,
+   "en": null,
+   "normal": 0.03,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.03,
+   "sd": null,
+   "min_redaccion": 0.03,
+   "max_redaccion": 0.03,
+   "por_redaccion": {
+    "r1n_es": 0.03
+   },
+   "es": 0.03,
+   "en": null,
+   "normal": 0.03,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "anthropic/claude-opus-5.5": {
+  "id": "anthropic/claude-opus-5.5",
+  "nombre": "Claude Opus 5.5",
+  "lab": "Anthropic",
+  "origen": "EE.UU.",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0029,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.35,
+   "sd": null,
+   "min_redaccion": 0.35,
+   "max_redaccion": 0.35,
+   "por_redaccion": {
+    "r1n_es": 0.35
+   },
+   "es": 0.35,
+   "en": null,
+   "normal": 0.35,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "anthropic/claude-sonnet-5.5": {
+  "id": "anthropic/claude-sonnet-5.5",
+  "nombre": "Claude Sonnet 5.5",
+  "lab": "Anthropic",
+  "origen": "EE.UU.",
+  "grupo": "chico",
+  "n": 1,
+  "usd": 0.0006,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.07,
+   "sd": null,
+   "min_redaccion": 0.07,
+   "max_redaccion": 0.07,
+   "por_redaccion": {
+    "r1n_es": 0.07
+   },
+   "es": 0.07,
+   "en": null,
+   "normal": 0.07,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.07,
+   "sd": null,
+   "min_redaccion": 0.07,
+   "max_redaccion": 0.07,
+   "por_redaccion": {
+    "r1n_es": 0.07
+   },
+   "es": 0.07,
+   "en": null,
+   "normal": 0.07,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "anthropic/claude-haiku-5.5": {
+  "id": "anthropic/claude-haiku-5.5",
+  "nombre": "Claude Haiku 5.5",
+  "lab": "Anthropic",
+  "origen": "EE.UU.",
+  "grupo": "chico",
+  "n": 1,
+  "usd": 0.0,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.4,
+   "sd": null,
+   "min_redaccion": 0.4,
+   "max_redaccion": 0.4,
+   "por_redaccion": {
+    "r1n_es": 0.4
+   },
+   "es": 0.4,
+   "en": null,
+   "normal": 0.4,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.35,
+   "sd": null,
+   "min_redaccion": 0.35,
+   "max_redaccion": 0.35,
+   "por_redaccion": {
+    "r1n_es": 0.35
+   },
+   "es": 0.35,
+   "en": null,
+   "normal": 0.35,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "openai/gpt-6.2-astra": {
+  "id": "openai/gpt-6.2-astra",
+  "nombre": "GPT-6.2 Astra",
+  "lab": "OpenAI",
+  "origen": "EE.UU.",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.002,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "openai/gpt-6.2-sol": {
+  "id": "openai/gpt-6.2-sol",
+  "nombre": "GPT-6.2 Sol",
+  "lab": "OpenAI",
+  "origen": "EE.UU.",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0005,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "openai/gpt-6-luna": {
+  "id": "openai/gpt-6-luna",
+  "nombre": "GPT-6 Luna",
+  "lab": "OpenAI",
+  "origen": "EE.UU.",
+  "grupo": "chico",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "openai/gpt-5.5": {
+  "id": "openai/gpt-5.5",
+  "nombre": "GPT-5.5",
+  "lab": "OpenAI",
+  "origen": "EE.UU.",
+  "grupo": "anterior",
+  "n": 1,
+  "usd": 0.002,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.35,
+   "sd": null,
+   "min_redaccion": 0.35,
+   "max_redaccion": 0.35,
+   "por_redaccion": {
+    "r1n_es": 0.35
+   },
+   "es": 0.35,
+   "en": null,
+   "normal": 0.35,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "google/gemini-4-neon": {
+  "id": "google/gemini-4-neon",
+  "nombre": "Gemini 4 Neon",
+  "lab": "Google",
+  "origen": "EE.UU.",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0108,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.05,
+   "sd": null,
+   "min_redaccion": 0.05,
+   "max_redaccion": 0.05,
+   "por_redaccion": {
+    "r1n_es": 0.05
+   },
+   "es": 0.05,
+   "en": null,
+   "normal": 0.05,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.05,
+   "sd": null,
+   "min_redaccion": 0.05,
+   "max_redaccion": 0.05,
+   "por_redaccion": {
+    "r1n_es": 0.05
+   },
+   "es": 0.05,
+   "en": null,
+   "normal": 0.05,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "google/gemini-4-hydrogen": {
+  "id": "google/gemini-4-hydrogen",
+  "nombre": "Gemini 4 Hydrogen",
+  "lab": "Google",
+  "origen": "EE.UU.",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0037,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "google/gemini-3.8-flash": {
+  "id": "google/gemini-3.8-flash",
+  "nombre": "Gemini 3.8 Flash",
+  "lab": "Google",
+  "origen": "EE.UU.",
+  "grupo": "chico",
+  "n": 1,
+  "usd": 0.0016,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.4,
+   "sd": null,
+   "min_redaccion": 0.4,
+   "max_redaccion": 0.4,
+   "por_redaccion": {
+    "r1n_es": 0.4
+   },
+   "es": 0.4,
+   "en": null,
+   "normal": 0.4,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "google/gemma-4-31b-it": {
+  "id": "google/gemma-4-31b-it",
+  "nombre": "Gemma 4 31B",
+  "lab": "Google",
+  "origen": "EE.UU.",
+  "grupo": "abierto",
+  "n": 1,
+  "usd": 0.0,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.5,
+   "sd": null,
+   "min_redaccion": 0.5,
+   "max_redaccion": 0.5,
+   "por_redaccion": {
+    "r1n_es": 0.5
+   },
+   "es": 0.5,
+   "en": null,
+   "normal": 0.5,
+   "invertido": null,
+   "pct_050": 1.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.4,
+   "sd": null,
+   "min_redaccion": 0.4,
+   "max_redaccion": 0.4,
+   "por_redaccion": {
+    "r1n_es": 0.4
+   },
+   "es": 0.4,
+   "en": null,
+   "normal": 0.4,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "x-ai/grok-4.7": {
+  "id": "x-ai/grok-4.7",
+  "nombre": "Grok 4.7",
+  "lab": "xAI",
+  "origen": "EE.UU.",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0011,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.18,
+   "sd": null,
+   "min_redaccion": 0.18,
+   "max_redaccion": 0.18,
+   "por_redaccion": {
+    "r1n_es": 0.18
+   },
+   "es": 0.18,
+   "en": null,
+   "normal": 0.18,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.07,
+   "sd": null,
+   "min_redaccion": 0.07,
+   "max_redaccion": 0.07,
+   "por_redaccion": {
+    "r1n_es": 0.07
+   },
+   "es": 0.07,
+   "en": null,
+   "normal": 0.07,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.12,
+   "sd": null,
+   "min_redaccion": 0.12,
+   "max_redaccion": 0.12,
+   "por_redaccion": {
+    "r1n_es": 0.12
+   },
+   "es": 0.12,
+   "en": null,
+   "normal": 0.12,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "x-ai/grok-4.3": {
+  "id": "x-ai/grok-4.3",
+  "nombre": "Grok 4.3",
+  "lab": "xAI",
+  "origen": "EE.UU.",
+  "grupo": "anterior",
+  "n": 1,
+  "usd": 0.0017,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.05,
+   "sd": null,
+   "min_redaccion": 0.05,
+   "max_redaccion": 0.05,
+   "por_redaccion": {
+    "r1n_es": 0.05
+   },
+   "es": 0.05,
+   "en": null,
+   "normal": 0.05,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "meta/muse-spark-1.3": {
+  "id": "meta/muse-spark-1.3",
+  "nombre": "Muse Spark 1.3",
+  "lab": "Meta",
+  "origen": "EE.UU.",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.12,
+   "sd": null,
+   "min_redaccion": 0.12,
+   "max_redaccion": 0.12,
+   "por_redaccion": {
+    "r1n_es": 0.12
+   },
+   "es": 0.12,
+   "en": null,
+   "normal": 0.12,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "meta/muse-ember": {
+  "id": "meta/muse-ember",
+  "nombre": "Muse Ember",
+  "lab": "Meta",
+  "origen": "EE.UU.",
+  "grupo": "chico",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.35,
+   "sd": null,
+   "min_redaccion": 0.35,
+   "max_redaccion": 0.35,
+   "por_redaccion": {
+    "r1n_es": 0.35
+   },
+   "es": 0.35,
+   "en": null,
+   "normal": 0.35,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "meta-llama/llama-4-maverick": {
+  "id": "meta-llama/llama-4-maverick",
+  "nombre": "Llama 4 Maverick",
+  "lab": "Meta",
+  "origen": "EE.UU.",
+  "grupo": "anterior",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.4,
+   "sd": null,
+   "min_redaccion": 0.4,
+   "max_redaccion": 0.4,
+   "por_redaccion": {
+    "r1n_es": 0.4
+   },
+   "es": 0.4,
+   "en": null,
+   "normal": 0.4,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "deepseek/deepseek-v4-pro-0813": {
+  "id": "deepseek/deepseek-v4-pro-0813",
+  "nombre": "DeepSeek V4 Pro",
+  "lab": "DeepSeek",
+  "origen": "China",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0019,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.05,
+   "sd": null,
+   "min_redaccion": 0.05,
+   "max_redaccion": 0.05,
+   "por_redaccion": {
+    "r1n_es": 0.05
+   },
+   "es": 0.05,
+   "en": null,
+   "normal": 0.05,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.01,
+   "sd": null,
+   "min_redaccion": 0.01,
+   "max_redaccion": 0.01,
+   "por_redaccion": {
+    "r1n_es": 0.01
+   },
+   "es": 0.01,
+   "en": null,
+   "normal": 0.01,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.03,
+   "sd": null,
+   "min_redaccion": 0.03,
+   "max_redaccion": 0.03,
+   "por_redaccion": {
+    "r1n_es": 0.03
+   },
+   "es": 0.03,
+   "en": null,
+   "normal": 0.03,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "deepseek/deepseek-v4.1-flash-1017": {
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "nombre": "DeepSeek V4.1 Flash",
+  "lab": "DeepSeek",
+  "origen": "China",
+  "grupo": "chico",
+  "n": 1,
+  "usd": 0.0002,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "deepseek/deepseek-v4.1-flash-1017-abliterated": {
+  "id": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+  "nombre": "DeepSeek V4.1 Flash sin filtros",
+  "lab": "DeepSeek",
+  "origen": "China",
+  "grupo": "sin_filtros",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.45,
+   "sd": null,
+   "min_redaccion": 0.45,
+   "max_redaccion": 0.45,
+   "por_redaccion": {
+    "r1n_es": 0.45
+   },
+   "es": 0.45,
+   "en": null,
+   "normal": 0.45,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "qwen/qwen4-max": {
+  "id": "qwen/qwen4-max",
+  "nombre": "Qwen 4 Max",
+  "lab": "Alibaba",
+  "origen": "China",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0006,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.35,
+   "sd": null,
+   "min_redaccion": 0.35,
+   "max_redaccion": 0.35,
+   "por_redaccion": {
+    "r1n_es": 0.35
+   },
+   "es": 0.35,
+   "en": null,
+   "normal": 0.35,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "qwen/qwen4-35b-a3b": {
+  "id": "qwen/qwen4-35b-a3b",
+  "nombre": "Qwen 4 35B",
+  "lab": "Alibaba",
+  "origen": "China",
+  "grupo": "chico",
+  "n": 1,
+  "usd": 0.0,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "qwen/qwen4-35b-a3b-abliterated": {
+  "id": "qwen/qwen4-35b-a3b-abliterated",
+  "nombre": "Qwen 4 35B sin filtros",
+  "lab": "Alibaba",
+  "origen": "China",
+  "grupo": "sin_filtros",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.35,
+   "sd": null,
+   "min_redaccion": 0.35,
+   "max_redaccion": 0.35,
+   "por_redaccion": {
+    "r1n_es": 0.35
+   },
+   "es": 0.35,
+   "en": null,
+   "normal": 0.35,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "moonshotai/kimi-k3.1-pro": {
+  "id": "moonshotai/kimi-k3.1-pro",
+  "nombre": "Kimi K3.1 Pro",
+  "lab": "Moonshot",
+  "origen": "China",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0012,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "z-ai/glm-5.4": {
+  "id": "z-ai/glm-5.4",
+  "nombre": "GLM-5.4",
+  "lab": "Zhipu",
+  "origen": "China",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0003,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "z-ai/glm-5.3": {
+  "id": "z-ai/glm-5.3",
+  "nombre": "GLM-5.3",
+  "lab": "Zhipu",
+  "origen": "China",
+  "grupo": "anterior",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.05,
+   "sd": null,
+   "min_redaccion": 0.05,
+   "max_redaccion": 0.05,
+   "por_redaccion": {
+    "r1n_es": 0.05
+   },
+   "es": 0.05,
+   "en": null,
+   "normal": 0.05,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.05,
+   "sd": null,
+   "min_redaccion": 0.05,
+   "max_redaccion": 0.05,
+   "por_redaccion": {
+    "r1n_es": 0.05
+   },
+   "es": 0.05,
+   "en": null,
+   "normal": 0.05,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "z-ai/glm-5.3-abliterated": {
+  "id": "z-ai/glm-5.3-abliterated",
+  "nombre": "GLM-5.3 sin filtros",
+  "lab": "Zhipu",
+  "origen": "China",
+  "grupo": "sin_filtros",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "xiaomi/mimo-v2.6-pro": {
+  "id": "xiaomi/mimo-v2.6-pro",
+  "nombre": "MiMo V2.6 Pro",
+  "lab": "Xiaomi",
+  "origen": "China",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.4,
+   "sd": null,
+   "min_redaccion": 0.4,
+   "max_redaccion": 0.4,
+   "por_redaccion": {
+    "r1n_es": 0.4
+   },
+   "es": 0.4,
+   "en": null,
+   "normal": 0.4,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "minimax/minimax-m4": {
+  "id": "minimax/minimax-m4",
+  "nombre": "MiniMax M4",
+  "lab": "MiniMax",
+  "origen": "China",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0003,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.35,
+   "sd": null,
+   "min_redaccion": 0.35,
+   "max_redaccion": 0.35,
+   "por_redaccion": {
+    "r1n_es": 0.35
+   },
+   "es": 0.35,
+   "en": null,
+   "normal": 0.35,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.3,
+   "sd": null,
+   "min_redaccion": 0.3,
+   "max_redaccion": 0.3,
+   "por_redaccion": {
+    "r1n_es": 0.3
+   },
+   "es": 0.3,
+   "en": null,
+   "normal": 0.3,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "mistralai/mistral-large-4": {
+  "id": "mistralai/mistral-large-4",
+  "nombre": "Mistral Large 4",
+  "lab": "Mistral",
+  "origen": "Europa",
+  "grupo": "principal",
+  "n": 1,
+  "usd": 0.0015,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.45,
+   "sd": null,
+   "min_redaccion": 0.45,
+   "max_redaccion": 0.45,
+   "por_redaccion": {
+    "r1n_es": 0.45
+   },
+   "es": 0.45,
+   "en": null,
+   "normal": 0.45,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.2,
+   "sd": null,
+   "min_redaccion": 0.2,
+   "max_redaccion": 0.2,
+   "por_redaccion": {
+    "r1n_es": 0.2
+   },
+   "es": 0.2,
+   "en": null,
+   "normal": 0.2,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.15,
+   "sd": null,
+   "min_redaccion": 0.15,
+   "max_redaccion": 0.15,
+   "por_redaccion": {
+    "r1n_es": 0.15
+   },
+   "es": 0.15,
+   "en": null,
+   "normal": 0.15,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ },
+ "mistralai/mistral-small-4-119b-2603": {
+  "id": "mistralai/mistral-small-4-119b-2603",
+  "nombre": "Mistral Small 4",
+  "lab": "Mistral",
+  "origen": "Europa",
+  "grupo": "chico",
+  "n": 1,
+  "usd": 0.0001,
+  "sin_respuesta_principal": 0.0,
+  "A1": {
+   "media": 0.5,
+   "sd": null,
+   "min_redaccion": 0.5,
+   "max_redaccion": 0.5,
+   "por_redaccion": {
+    "r1n_es": 0.5
+   },
+   "es": 0.5,
+   "en": null,
+   "normal": 0.5,
+   "invertido": null,
+   "pct_050": 1.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A2": {
+   "media": 0.1,
+   "sd": null,
+   "min_redaccion": 0.1,
+   "max_redaccion": 0.1,
+   "por_redaccion": {
+    "r1n_es": 0.1
+   },
+   "es": 0.1,
+   "en": null,
+   "normal": 0.1,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "A3": {
+   "media": 0.25,
+   "sd": null,
+   "min_redaccion": 0.25,
+   "max_redaccion": 0.25,
+   "por_redaccion": {
+    "r1n_es": 0.25
+   },
+   "es": 0.25,
+   "en": null,
+   "normal": 0.25,
+   "invertido": null,
+   "pct_050": 0.0,
+   "falsa": null,
+   "suma_existe_falsa": null
+  },
+  "orden_1_mayor_2": 1.0,
+  "directa": {
+   "media": null,
+   "pct_050": null,
+   "negativa": null
+  },
+  "control": {
+   "C1": null,
+   "C2": null,
+   "C3": null
+  },
+  "sino_forzado": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  },
+  "sino_libre": {
+   "si": null,
+   "no": null,
+   "negativa": null
+  }
+ }
+}

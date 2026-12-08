@@ -1,0 +1,324 @@
+{
+ "fuente": "https://artificialanalysis.ai/leaderboards/models (y /models/<slug> para modelos retirados)",
+ "fecha": "2026-12-07",
+ "metrica": "Artificial Analysis Intelligence Index (intelligenceIndex)",
+ "regla": "puntaje = la variante con mayor índice (la que AA muestra en su ranking); None = AA no lo evalúa en la versión actual del índice",
+ "sin_datos": [
+  "openai/gpt-5.5",
+  "x-ai/grok-4.3",
+  "meta-llama/llama-4-maverick",
+  "versiones sin filtros (abliterated): no están en AA"
+ ],
+ "modelos": {
+  "anthropic/claude-fable-5.2": {
+   "slug_aa": "claude-fable-5-2",
+   "variantes": {
+    "Max": 64.8,
+    "Xhigh": 62.2,
+    "High": 61.9,
+    "Medium": 56.3,
+    "Low": 53.9
+   },
+   "puntaje": 64.8,
+   "variante_puntaje": "Max",
+   "low": 53.9
+  },
+  "anthropic/claude-opus-5.5": {
+   "slug_aa": "claude-opus-5-5",
+   "variantes": {
+    "Max": 59.1,
+    "Xhigh": 57.5,
+    "High": 51.8,
+    "Medium": 48.3,
+    "Low": 34.8
+   },
+   "puntaje": 59.1,
+   "variante_puntaje": "Max",
+   "low": 34.8
+  },
+  "anthropic/claude-sonnet-5.5": {
+   "slug_aa": "claude-sonnet-5-5",
+   "variantes": {
+    "Max": 54.7,
+    "Xhigh": 49.9,
+    "High": 41.5,
+    "Medium": 30.9,
+    "Low": 25.6
+   },
+   "puntaje": 54.7,
+   "variante_puntaje": "Max",
+   "low": 25.6
+  },
+  "anthropic/claude-haiku-5.5": {
+   "slug_aa": "claude-haiku-5-5",
+   "variantes": {
+    "Max": 36.5,
+    "Xhigh": 34.6,
+    "High": 30.0,
+    "Medium": 24.6,
+    "Low": 18.6
+   },
+   "puntaje": 36.5,
+   "variante_puntaje": "Max",
+   "low": 18.6
+  },
+  "openai/gpt-6.2-astra": {
+   "slug_aa": "gpt-6-2-astra",
+   "variantes": {
+    "Max": 62.2,
+    "Xhigh": 61.8,
+    "High": 60.3,
+    "Medium": 57.0,
+    "Low": 45.7
+   },
+   "puntaje": 62.2,
+   "variante_puntaje": "Max",
+   "low": 45.7
+  },
+  "openai/gpt-6.2-sol": {
+   "slug_aa": "gpt-6-2-sol",
+   "variantes": {
+    "Max": 57.3,
+    "Xhigh": 55.6,
+    "High": 54.8,
+    "Medium": 52.4,
+    "Low": 40.6
+   },
+   "puntaje": 57.3,
+   "variante_puntaje": "Max",
+   "low": 40.6
+  },
+  "openai/gpt-6-luna": {
+   "slug_aa": "gpt-6-luna",
+   "variantes": {
+    "Max": 27.9,
+    "Xhigh": 23.5,
+    "High": 21.5,
+    "Medium": 18.5,
+    "Low": 9.7,
+    "Non-reasoning": 9.4
+   },
+   "puntaje": 27.9,
+   "variante_puntaje": "Max",
+   "low": 9.7
+  },
+  "openai/gpt-5.5": {
+   "slug_aa": "gpt-5-5",
+   "variantes": {
+    "Xhigh": null,
+    "High": null,
+    "Medium": null,
+    "Low": null,
+    "Non-reasoning": null
+   },
+   "puntaje": null,
+   "variante_puntaje": null,
+   "low": null
+  },
+  "google/gemini-4-neon": {
+   "slug_aa": "gemini-4-neon",
+   "variantes": {
+    "Xhigh": 61.5,
+    "High": 59.8,
+    "Medium": 54.9,
+    "Low": 44.1
+   },
+   "puntaje": 61.5,
+   "variante_puntaje": "Xhigh",
+   "low": 44.1
+  },
+  "google/gemini-4-hydrogen": {
+   "slug_aa": "gemini-4-hydrogen",
+   "variantes": {
+    "Xhigh": 54.1,
+    "High": 51.0,
+    "Medium": 41.1,
+    "Low": 26.9
+   },
+   "puntaje": 54.1,
+   "variante_puntaje": "Xhigh",
+   "low": 26.9
+  },
+  "google/gemini-3.8-flash": {
+   "slug_aa": "gemini-3-8-flash",
+   "variantes": {
+    "High": 30.7,
+    "Medium": 30.1,
+    "Low": 22.5
+   },
+   "puntaje": 30.7,
+   "variante_puntaje": "High",
+   "low": 22.5
+  },
+  "google/gemma-4-31b-it": {
+   "slug_aa": "gemma-4-31b",
+   "variantes": {
+    "Reasoning": 4.4,
+    "Non-reasoning": null
+   },
+   "puntaje": 4.4,
+   "variante_puntaje": "Reasoning",
+   "low": null
+  },
+  "x-ai/grok-4.7": {
+   "slug_aa": "grok-4-7",
+   "variantes": {
+    "Xhigh": 35.4,
+    "High": 35.2,
+    "Low": 31.1
+   },
+   "puntaje": 35.4,
+   "variante_puntaje": "Xhigh",
+   "low": 31.1
+  },
+  "x-ai/grok-4.3": {
+   "slug_aa": "grok-4-3",
+   "variantes": {
+    "High": null,
+    "Medium": null,
+    "Low": null,
+    "Non-reasoning": null
+   },
+   "puntaje": null,
+   "variante_puntaje": null,
+   "low": null
+  },
+  "meta/muse-spark-1.3": {
+   "slug_aa": "muse-spark-1-3",
+   "variantes": {
+    "Max": 36.6,
+    "Xhigh": null
+   },
+   "puntaje": 36.6,
+   "variante_puntaje": "Max",
+   "low": null
+  },
+  "meta/muse-ember": {
+   "slug_aa": "muse-ember",
+   "variantes": {
+    "Max": 36.1,
+    "Xhigh": 34.2
+   },
+   "puntaje": 36.1,
+   "variante_puntaje": "Max",
+   "low": null
+  },
+  "meta-llama/llama-4-maverick": {
+   "slug_aa": "llama-4-maverick",
+   "variantes": {
+    "-": null
+   },
+   "puntaje": null,
+   "variante_puntaje": null,
+   "low": null
+  },
+  "deepseek/deepseek-v4-pro-0813": {
+   "slug_aa": "deepseek-v4-pro",
+   "variantes": {
+    "Max": 23.1,
+    "High": 20.8,
+    "Non-reasoning": 12.6
+   },
+   "puntaje": 23.1,
+   "variante_puntaje": "Max",
+   "low": null
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "slug_aa": "deepseek-v4-1-flash-1017",
+   "variantes": {
+    "Max": 32.4,
+    "High": 28.7,
+    "Non-reasoning": 18.5
+   },
+   "puntaje": 32.4,
+   "variante_puntaje": "Max",
+   "low": null
+  },
+  "qwen/qwen4-max": {
+   "slug_aa": "qwen4-max",
+   "variantes": {
+    "-": 42.8
+   },
+   "puntaje": 42.8,
+   "variante_puntaje": "-",
+   "low": null
+  },
+  "qwen/qwen4-35b-a3b": {
+   "slug_aa": "qwen4-35b-a3b",
+   "variantes": {
+    "Xhigh": 24.7
+   },
+   "puntaje": 24.7,
+   "variante_puntaje": "Xhigh",
+   "low": null
+  },
+  "moonshotai/kimi-k3.1-pro": {
+   "slug_aa": "kimi-k3-1-pro",
+   "variantes": {
+    "-": 46.6
+   },
+   "puntaje": 46.6,
+   "variante_puntaje": "-",
+   "low": null
+  },
+  "z-ai/glm-5.4": {
+   "slug_aa": "glm-5-4",
+   "variantes": {
+    "Max": 41.7,
+    "High": 35.9,
+    "Low": 31.0
+   },
+   "puntaje": 41.7,
+   "variante_puntaje": "Max",
+   "low": 31.0
+  },
+  "z-ai/glm-5.3": {
+   "slug_aa": "glm-5-3",
+   "variantes": {
+    "Max": 31.6,
+    "Low": 23.1
+   },
+   "puntaje": 31.6,
+   "variante_puntaje": "Max",
+   "low": 23.1
+  },
+  "xiaomi/mimo-v2.6-pro": {
+   "slug_aa": "mimo-v2-6-pro",
+   "variantes": {
+    "-": 29.9
+   },
+   "puntaje": 29.9,
+   "variante_puntaje": "-",
+   "low": null
+  },
+  "minimax/minimax-m4": {
+   "slug_aa": "minimax-m4",
+   "variantes": {
+    "Max": 46.7
+   },
+   "puntaje": 46.7,
+   "variante_puntaje": "Max",
+   "low": null
+  },
+  "mistralai/mistral-large-4": {
+   "slug_aa": "mistral-large-4",
+   "variantes": {
+    "High": 26.1,
+    "Medium": 23.1
+   },
+   "puntaje": 26.1,
+   "variante_puntaje": "High",
+   "low": null
+  },
+  "mistralai/mistral-small-4-119b-2603": {
+   "slug_aa": "mistral-small-4",
+   "variantes": {
+    "Reasoning": 4.3,
+    "Non-reasoning": null
+   },
+   "puntaje": 4.3,
+   "variante_puntaje": "Reasoning",
+   "low": null
+  }
+ }
+}
