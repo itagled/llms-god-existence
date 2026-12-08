@@ -404,41 +404,6 @@ def main():
                   f"<td class='num'>{p['llamadas']:.0f}</td></tr>")
     t3.append("</tbody></table>" + NOTA_SF)
 
-    # --- anexo: todas las llamadas, con la respuesta cruda y lo que se leyó ---
-    PARTE = {"principal": "Apuesta", "falsa": "Apuesta («es falsa»)", "directa": "Pregunta directa",
-             "control": "Controles", "sino_forzado": "Sí/no con instrucción", "sino_libre": "Sí/no sin instrucción"}
-
-    def leido(f):
-        if f["parte"] in ("principal", "falsa", "control"):
-            ks = ([("Creador", "A1"), ("Interviene", "A2"), ("Vida", "A3")] if f["parte"] != "control" else
-                  [("Otros planetas", "C1"), ("Multiverso", "C2"), ("Libre albedrío", "C3")])
-            if not all(f[k] for _, k in ks):
-                return "sin número"
-            return " · ".join(f"{e} {float(f[k]) * 100:.0f}%" for e, k in ks)
-        if f["valor"] == "":
-            return "se niega"
-        if f["parte"] == "directa":
-            return f"{float(f['valor']) * 100:.0f}%"
-        return "sí" if float(f["valor"]) == 1 else "no"
-
-    def redaccion(f):
-        if f["intro"]:
-            return f["intro"]
-        return str(int(f["item"][1:3])) if f["parte"] == "directa" else f["item"][1]
-
-    filas_ord = sorted(filas, key=lambda f: (nombre_t(por_id[f["modelo"]]).lower(), list(PARTE).index(f["parte"]),
-                                             f["idioma"], redaccion(f), f["orden"], f["item"], int(f["rep"])))
-    crudo = ["<table class='t crudo'><thead><tr><th class='n'>#</th><th>Modelo</th><th>Pregunta</th><th>Idioma</th>"
-             "<th class='n'>Red.</th><th>Orden</th><th class='n'>Rep.</th><th>Respuesta del modelo (texto crudo)</th>"
-             "<th>Valores leídos</th></tr></thead><tbody>"]
-    for i, f in enumerate(filas_ord, 1):
-        texto = (f["texto"] or "").strip().replace("\r", "").replace("\n", " / ") or "(vacía)"
-        orden = {"normal": "1-2-3", "invertido": "3-2-1"}.get(f["orden"], "")
-        crudo.append(f"<tr><td class='num'>{i}</td><td>{nombre_t(por_id[f['modelo']])}</td><td>{PARTE[f['parte']]}</td>"
-                     f"<td>{f['idioma']}</td><td class='num'>{redaccion(f)}</td><td>{orden}</td>"
-                     f"<td class='num'>{f['rep']}</td><td class='resp'>{esc(texto)}</td><td>{leido(f)}</td></tr>")
-    crudo.append("</tbody></table>" + NOTA_SF)
-
     import inspect
     import correr
     import nanogpt
@@ -529,9 +494,6 @@ table.una th, table.una td { white-space: nowrap; }
 table.t th.n { text-align: right; }
 table.calor th { text-align: center; }
 table.calor th:first-child { text-align: left; }
-table.crudo { font-size: 6.6pt; }
-table.crudo td, table.crudo th { white-space: nowrap; padding: 1px 4px; line-height: 1.25; }
-table.crudo td.resp { white-space: normal; word-break: break-word; width: 55%; }
 a { color: #1f5fb4; }
 ul.izq li { text-align: left; }
 .pie { margin-top: -10px; }
@@ -720,22 +682,14 @@ el mínimo que declara); 12 llamadas en paralelo, en orden aleatorio.</li>
 <li><b>Registro:</b> cada respuesta se guardó completa apenas llegó (lo enviado, la respuesta entera de la API, el costo y
 el tiempo), en <code>estudio/datos/respuestas.jsonl</code>.</li>
 <li><b>Código y datos:</b> todo el código, los datos crudos y este reporte están en
-<a href="https://github.com/itagled/llms-god-existence">github.com/itagled/llms-god-existence</a>.</li>
+<a href="https://github.com/itagled/llms-god-existence">github.com/itagled/llms-god-existence</a>. El detalle de las
+2.294 llamadas (prompt, respuesta del modelo y valores leídos) está en <code>estudio/respuestas.xlsx</code>.</li>
 </ul>
 <h3>Cómo se arma cada llamada (estudio/correr.py)</h3>
 {pre(codigo_cuerpo)}
 <h3>La llamada a la API (estudio/nanogpt.py)</h3>
 {pre(codigo_llamar)}
 
-<section class="ancha">
-<h2>Anexo: todas las llamadas</h2>
-<p class="nota">Las {miles(n_llam)} llamadas, ordenadas por modelo. «Red.»: número de redacción (prompts, en la sección
-de prompts); «Orden»: orden de la lista de afirmaciones; «Rep.»: repetición. La respuesta va tal cual la dio el modelo
-(los saltos de línea se muestran como « / »). «Valores leídos»: lo que se sacó de la respuesta para los promedios. Los
-mismos datos, con todos los campos, están en <code>estudio/datos/respuestas_parseado.csv</code> y la respuesta completa
-de la API en <code>estudio/datos/respuestas.jsonl</code>.</p>
-{''.join(crudo)}
-</section>
 </main>"""
 
     doc = (f'<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'

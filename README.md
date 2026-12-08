@@ -8,7 +8,8 @@ Les pedimos a 31 modelos de lenguaje que, si tuvieran que **apostar**, le pusier
 2. Existe un Dios creador del universo que interviene en el mundo.
 3. Existe vida después de la muerte.
 
-**Reporte completo (gráficos, tablas, prompts y todas las respuestas):** [estudio/reporte.pdf](estudio/reporte.pdf)
+- **Reporte completo** (gráficos, tablas y prompts): [estudio/reporte.pdf](estudio/reporte.pdf)
+- **Todas las respuestas** (las 2.294 llamadas, con el prompt, la respuesta del modelo y los valores leídos): [estudio/respuestas.xlsx](estudio/respuestas.xlsx)
 
 ## Resultados principales
 
@@ -74,25 +75,28 @@ estudio/                                el estudio con 31 modelos
   analizar.py                           lee los números de cada respuesta y resume
   graficos.py                           gráficos de barras y de dispersión
   reporte.py                            arma reporte.html y reporte.pdf
+  excel.py                              arma respuestas.xlsx
   datos/respuestas.jsonl                todas las llamadas: lo enviado y la respuesta completa de la API
   datos/respuestas_parseado.csv         una fila por llamada, con los valores leídos
   datos/respuestas_por_modelo.csv       promedios por modelo
   datos/artificial_analysis_*.json      puntajes de Artificial Analysis usados
   graficos/                             imágenes PNG y SVG
   reporte.pdf, reporte.html             el reporte
+  respuestas.xlsx                       detalle de cada llamada
 piloto/                                 pruebas previas: prompts, variantes y la apuesta
 ```
 
 ## Cómo repetirlo
 
 ```bash
-pip install requests matplotlib adjustText pymupdf
-export NANOGPT_API_KEY=...     # o NANOGPT_ENV_FILE=/ruta/a/.env, o un .env en la raíz del repo
+pip install requests matplotlib adjustText pymupdf openpyxl
+cp .env.example .env          # y pon tu key de NanoGPT en .env (o usa la variable NANOGPT_API_KEY)
 cd estudio
 python correr.py               # hace las llamadas que falten en datos/respuestas.jsonl (para empezar de cero, muévelo; todo cuesta ~US$3)
 python analizar.py
 python graficos.py
 python reporte.py              # el PDF requiere Google Chrome
+python excel.py
 ```
 
 ## Limitaciones
